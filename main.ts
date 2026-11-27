@@ -7,4 +7,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", "🍹\n", "utf8");
+const VACATION = "🍹";
+writeFileSync("/output/entry.txt", VACATION + "\n", "utf8");
